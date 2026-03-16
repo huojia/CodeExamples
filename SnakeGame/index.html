@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪食蛇</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>贪食蛇</h1>
+    <div class="info-bar">
+      <span>得分: <strong id="score">0</strong></span>
+      <span>最高分: <strong id="high-score">0</strong></span>
+      <span>等级: <strong id="level">1</strong></span>
+    </div>
+    <canvas id="game-canvas" width="400" height="400"></canvas>
+    <div class="controls">
+      <button id="start-btn">开始游戏</button>
+      <button id="pause-btn" disabled>暂停</button>
+    </div>
+    <div class="instructions">
+      <p>使用方向键或 WASD 控制蛇的移动</p>
+      <p>按空格键暂停/继续</p>
+    </div>
+  </div>
+  <script src="snake.js"></script>
+</body>
+</html>
